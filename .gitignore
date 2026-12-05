@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Large Monte Carlo dumps: keep the figures and summary CSVs, skip raw per-game logs
+results/raw/
